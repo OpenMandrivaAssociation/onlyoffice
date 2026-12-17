@@ -26,7 +26,7 @@
 
 Name:		onlyoffice
 Version:	10.0.0
-Release:	7
+Release:	8
 Summary:	Office suite for documents, spreadsheets and presentations
 Group:		Office
 # Program text is AGPL-3.0-only. Non-code assets are CC-BY-SA-4.0.
@@ -69,7 +69,7 @@ BuildRequires:	python
 BuildRequires:	hunspell
 BuildRequires:	myspell-en
 BuildRequires:	myspell-de
-BuildRequires:	cef
+BuildRequires:	cef >= 159.0.8154.58
 BuildRequires:	pkgconfig(v8)
 BuildRequires:	python%{pyver}dist(pillow)
 BuildRequires:	pkgconfig(Qt6Core)
@@ -109,7 +109,7 @@ BuildRequires:	pkgconfig(librevenge-stream-0.0)
 BuildRequires:	pkgconfig(librevenge-0.0)
 BuildRequires:	pkgconfig(hunspell)
 BuildRequires:	pkgconfig(cryptopp)
-BuildRequires:	pkgconfig(cef)
+BuildRequires:	pkgconfig(cef) >= 159.0.8154.58
 BuildRequires:	pkgconfig(x11)
 BuildRequires:	pkgconfig(xcb)
 BuildRequires:	pkgconfig(x11-xcb)
@@ -124,7 +124,7 @@ BuildRequires:	cmake(boost_filesystem)
 BuildRequires:	cmake(boost_regex)
 BuildRequires:	cmake(boost_date_time)
 
-Requires:	cef
+Requires:	cef >= 159.0.8154.58
 Requires:	hicolor-icon-theme
 Requires:	hunspell
 Requires:	myspell-en
